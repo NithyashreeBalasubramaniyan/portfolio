@@ -1,0 +1,124 @@
+.footer{
+    width: 80vw;
+    margin: 30px auto;
+}
+.footer-main{
+    width: 100%;
+    display: flex;
+  
+    justify-content: space-between;
+}
+.footer-left{
+    width: 35%;
+     display: flex;
+    flex-direction: column;
+
+}
+.footer-left p{
+    margin-top: 10px;
+       color:#bbb;
+}
+.logo-img{
+    width: 100px;
+    height: 50px;
+}
+.footer-right{
+      display: flex;
+      align-items: center;
+      gap:30px;
+}
+.subscribe-space{
+        display: flex;
+      align-items: center;
+      gap:20px;
+      width: 350px;
+      background-color: rgb(40, 35, 35);
+      padding: 15px;
+    border-radius: 20px;
+
+}
+.subscribe-space input{
+    padding: 6px;
+    flex:1;
+    background-color: transparent;
+    color:white;
+    border: none;
+}
+.subscribe-space input:focus{
+    outline: none;
+}
+.footer-right button{
+     max-width: 350px;
+    margin:20px auto;
+    padding: 10px ;
+    border-radius: 15px;
+    color:white;
+    background:linear-gradient(to right,#B415FF,#DF8908 ) ;
+    border:none;
+    font-weight: bolder;
+    
+}
+.footer hr{
+    width: 100%;
+    margin-top: 20px ;
+
+}
+.footer-bottom{
+    width: 80vw;
+    margin: 20px auto;
+   
+    display: flex;
+   align-items: center;
+    justify-content: space-between;
+     color:#bbb;
+
+
+}
+.footer-minis-sep{
+    font-size: 26px;
+}
+.footer-minis{
+   
+     display: flex;
+     align-items: center;
+      gap:20px;
+      color:#bbb;
+
+}
+.footer-icons{
+
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.footer-icon:hover{
+    color:#fff1f1;
+
+}
+
+.footer-icon{
+    font-size: 26px;
+}
+@media (max-width:770px){
+    .footer-main{
+        display: flex;
+        flex-direction: column;
+        gap:10px;
+    }
+    .footer-left{
+        width: 100%;
+    }
+    .footer-bottom{
+        
+        display: flex;
+        flex-direction: column-reverse;
+    }
+    .footer-minis{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .footer-icon{
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+}

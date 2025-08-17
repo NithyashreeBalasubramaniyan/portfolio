@@ -1,0 +1,64 @@
+.myservice-block{
+    margin-top: 70px;
+    width: 85vw;
+    display: flex;
+    flex-direction:column ;
+    gap:10px;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    margin-bottom: 40px;
+}
+.myservices{
+    margin-top: 20px;
+    width: 80vw;
+    display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+     gap:20px;
+}
+.service{
+   margin-top: 20px;
+    border-radius: 15px;
+    padding: 10px;
+    margin-right:25px;
+    margin-bottom: 25px;
+    border: 1px solid gray;
+  
+
+}
+.service-title{
+    text-align: center;
+    margin-bottom: 20px;
+     background:linear-gradient(115deg,#DF8908 ,#B415FF);
+     -webkit-background-clip: text;
+     color: transparent;
+}
+.service p{
+    color: rgb(188, 187, 187);
+    margin-bottom: 25px;
+    height: 100px;
+    width: 95%;
+}
+.read-div{
+    display: flex;
+    gap:10px;
+    align-items: center;
+}
+.read-div img{
+    width: 30px;
+}
+.read-div span{
+   color:rgb(188, 187, 187);
+  
+}
+.service:hover{
+     border:2px solid #ff00ff;
+    transform: scale(1.05);
+    background-image: linear-gradient(45deg,#3f0028,#582300) ;
+    transition: 0.4s linear;
+}
+.service-no{
+    text-align: center;
+    color: white;
+    margin:10px auto;
+}

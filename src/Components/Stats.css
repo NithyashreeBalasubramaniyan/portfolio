@@ -1,0 +1,31 @@
+.stats-container {
+  width:80vw;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 3rem;
+  margin-top: 0.7rem;
+  margin-bottom: 1rem;
+}
+.seperate-bar{
+    font-size: 40px;
+    color: gray;
+}
+
+.stat {
+  text-align: center;
+  color: white;
+}
+
+.stat h2 {
+  font-size:30px;
+  font-weight: bold;
+  background: linear-gradient(90deg, orange, magenta);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.stat p {
+  font-size: 1rem;
+  opacity: 0.8;
+}
