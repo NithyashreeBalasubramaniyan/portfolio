@@ -2,7 +2,7 @@ import React from "react";
 import { FaArrowRight } from "react-icons/fa";
 
 import theme_pattern from "/theme_pattern.svg"; // adjust path if needed
-import "./MyWork.css";
+import "./Mywork.css";
 import project1_img from '/project1.png'; // Tomato
 import project2_img from '/project2.png'; // Quick Chat
 import project3_img from '/project3.png'; // Quick.AI
